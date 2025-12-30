@@ -1,68 +1,65 @@
-\# SILENT REVENUE LEAK DETECTOR 💸
+## Silent Revenue Leak Detector
 
+Silent Revenue Leak Detector is a Python-based dashboard that helps find
+hidden revenue loss in an application.
 
+Usually, companies only see total revenue numbers.
+This project goes one step deeper and shows **where revenue is getting lost**
+because of payment failures, cart abandonment, and user behavior issues.
 
-A role-based analytics dashboard that helps companies identify hidden revenue loss caused by
+I built this project to understand how data analytics is used in real
+business scenarios, not just for reports but for decision-making.
 
-payment failures, cart abandonment, and user behavior patterns.
+---
 
+## Why I built this project
 
+Most dashboards answer only one question:
 
-\## 🚀 Features
+> “How much revenue did we make today?”
 
-\- Role-based login (Analyst / Manager / Ops)
+But they don’t clearly answer:
+- Why did revenue drop?
+- Where are users leaving the checkout?
+- Which users or devices are causing more failures?
+- How much money is being lost silently?
 
-\- Real-time revenue leakage metrics
+This project helps answer those questions.
 
-\- Cart abandonment detection
+---
 
-\- User, device \& city level analysis
+## What this project shows
 
-\- Date range filtering
+- Payment failure rate and revenue lost
+- Cart abandonment rate
+- Analysis by user type (new / returning)
+- Device-wise and city-wise impact
+- Date range filtering
+- Simple business insights and suggestions
+- Option to download filtered data
 
-\- Business insights \& recommended actions
+---
 
-\- Downloadable reports
+## Tech stack used
 
+- Python
+- Pandas
+- Streamlit
 
+---
 
-\## 🧠 Problem Statement
+## How it works (simple flow)
 
-Most companies only see:
+1. Transaction and user behavior data is loaded
+2. Key metrics like failure rate and revenue loss are calculated
+3. Filters are applied (user type, device, city, date)
+4. The dashboard highlights problem areas
+5. Insights help understand where action is needed
 
-> “Today’s revenue = ₹X”
+---
 
-
-
-This system answers:
-
-\- Why did revenue drop?
-
-\- Where are users abandoning checkout?
-
-\- Which segment is causing revenue leakage?
-
-\- What is the cost of inaction?
-
-
-
-\## 🛠 Tech Stack
-
-\- Python
-
-\- Streamlit
-
-\- Pandas
-
-
-
-\## ▶️ How to Run
+## How to run the project
 
 ```bash
-
 pip install -r requirements.txt
-
 streamlit run src/app.py
-
-
-
